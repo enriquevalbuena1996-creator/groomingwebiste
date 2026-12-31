@@ -27,7 +27,7 @@ const contactInfo = [
   {
     icon: Clock,
     label: 'Hours',
-    value: 'Mon-Sat: 8am - 6pm',
+    value: 'Mon-Sun: 8am - 6pm',
     href: null,
   },
 ]
